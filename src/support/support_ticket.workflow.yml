@@ -1,0 +1,6 @@
+name: support_ticket_workflow
+
+steps:
+  - classify_ticket
+  - assign_team
+  - send_notification

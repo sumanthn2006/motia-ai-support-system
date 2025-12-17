@@ -1,0 +1,5 @@
+{
+    "title": "Payment failed",
+    "description": "My payment failed when trying to checkout.",
+    "email": "user@example.com"
+}
